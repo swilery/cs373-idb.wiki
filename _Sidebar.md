@@ -2,6 +2,10 @@
 * [Introduction](https://github.com/swilery/cs373-idb/wiki/Introduction)
   * [Overview](https://github.com/swilery/cs373-idb/wiki/Overview)
   * [Pillars](https://github.com/swilery/cs373-idb/wiki/Pillars)
-* Design
-* Tools
-* Hosting
+* [Design](https://github.com/swilery/cs373-idb/wiki/Design)
+  * [Products](https://github.com/swilery/cs373-idb/wiki/Products)
+  * [Manufacturers](https://github.com/swilery/cs373-idb/wiki/Manufacturers)
+  * [Retailers](https://github.com/swilery/cs373-idb/wiki/Retailers)
+  * [RESTful API](https://github.com/swilery/cs373-idb/wiki/RESTful-API)
+* [Tools](https://github.com/swilery/cs373-idb/wiki/Tools)
+* [Hosting](https://github.com/swilery/cs373-idb/wiki/Hosting)
