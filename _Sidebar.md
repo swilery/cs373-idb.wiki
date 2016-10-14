@@ -1,5 +1,5 @@
 - [Title](https://github.com/swilery/cs373-idb/wiki)
-- Introduction
+- [Introduction](https://github.com/swilery/cs373-idb/wiki/Introduction)
 - Design
 - Tools
 - Hosting
