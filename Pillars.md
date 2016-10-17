@@ -1,8 +1,8 @@
-##Products
-Products Description Here
+##Articles
+Articles Description Here
 
-##Manufacturers
-Manufacturers Description Here
+##Sources
+Sources Description Here
 
-##Retailers
-Retailers Description Here
+##Locations
+Locations Description Here
