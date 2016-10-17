@@ -1,4 +1,4 @@
-##CS373 IDB Project Technical Report - Computer Hardware Website
+##CS373 IDB Project Technical Report - News Archive Website
 
 ###Team Tinfoil Hat Lizard People
 Members:
