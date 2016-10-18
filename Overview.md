@@ -1,1 +1,1 @@
-Overview Here
+Our project's purpose is to create a news archive website that displays a variety of information collected about news articles, sources that publish articles, and the countries that articles and sources are about or from. The information visible on the website is collected from several APIs across the web and stored within a database. Users will also have the ability to search and sort information using a variety of interactive features. 
