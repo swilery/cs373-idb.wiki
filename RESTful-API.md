@@ -3,11 +3,11 @@ Link to Apiary Documentation Here
 
 General Request Description Here
 
-###Product Requests
-Product Request Description Here
+###Article Requests
+Article Request Description Here
 
-###Manufacturer Requests
-Manufacturer Requests Here
+###Source Requests
+Source Requests Here
 
-###Retailer Requests
-Retailer Requests Here
+###Location Requests
+Location Requests Here
