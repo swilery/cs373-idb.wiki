@@ -7,8 +7,10 @@ Back-End Tools Description Here
 ##Data Sources
 An API called [News API](https://newsapi.org/) was used to obtain information about news articles from sixty-six different news sources. A single HTTP request was made to obtain information about the news sources including, most importantly, their string identifier. Using this string identifier, a python script was able to iterate over each of the sources and make an HTTP request for the article metadata stored by News API for that particular source.
 
-A second API called [REST Countries](http://restcountries.eu/) was used to collect information about the countries where sources were located and where articles were from/about.
+A second API called [Newslookup](http://www.newslookup.com/api_docs.html) was used to obtain additional news articles. This API allowed HTTP requests to be made by geographic region enabling articles to be organized by location. This API provided a wider variety of locations information than what was found in the News API.
 
-The information from the two APIs was used to create the initial static HTML pages.
+A final API called [REST Countries](http://restcountries.eu/) was used to collect information about the countries where sources were located and where articles were from/about.
+
+The information from the News API and REST Countries API was used to create the initial static HTML pages. Data obtained from the Newslookup API will be incorporated into the final database at a later time.
 
 APIary is an API documentation tool used to document and outline the RESTful API that our website will provide. Developers will be able to obtain json formatted data from our website regarding articles, sources, and locations.
