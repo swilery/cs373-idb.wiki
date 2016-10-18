@@ -2,7 +2,11 @@
 Front-End Tools Description Here
 
 ##Back-End Tools
-Back-End Tools Description Here
+The back-end of the website consists of two parts, the database and the web framework.
+
+The database will be implemented using SQLAlchemy and PostgreSQL.
+
+The web framework is implemented using Python and Flask to allow the website to be run as an application. Flask also serves to handle routing and to insert static content into the HTML page templates.
 
 ##Data Sources
 An API called [News API](https://newsapi.org/) was used to obtain information about news articles from sixty-six different news sources. A single HTTP request was made to obtain information about the news sources including, most importantly, their string identifier. Using this string identifier, a python script was able to iterate over each of the sources and make an HTTP request for the article metadata stored by News API for that particular source.
