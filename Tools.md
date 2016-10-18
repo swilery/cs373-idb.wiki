@@ -1,10 +1,10 @@
 ##Front-End Tools
-The front-end of the website is implemented using CSS, Bootstrap, Javascript, and AngularJS.
+The front-end of the website is implemented using CSS, [Bootstrap](http://getbootstrap.com/), Javascript, and [AngularJS](https://angularjs.org/).
 
 ##Back-End Tools
 The back-end of the website consists of two parts, the database and the web framework.
 
-The database will be implemented using SQLAlchemy and PostgreSQL.
+The database will be implemented using [SQLAlchemy](http://www.sqlalchemy.org/) and [PostgreSQL](http://www.postgresql.org/).
 
 The web framework is implemented using Python and Flask to allow the website to be run as an application. Flask also serves to handle routing and to insert static content into the HTML page templates.
 
@@ -17,4 +17,4 @@ A final API called [REST Countries](http://restcountries.eu/) was used to collec
 
 The information from the News API and REST Countries API was used to create the initial static HTML pages. Data obtained from the Newslookup API will be incorporated into the final database at a later time.
 
-APIary is an API documentation tool used to document and outline the RESTful API that our website will provide. Developers will be able to obtain json formatted data from our website regarding articles, sources, and locations.
+[APIary](https://apiary.io/) is an API documentation tool used to document and outline the RESTful API that our website will provide. Developers will be able to obtain json formatted data from our website regarding articles, sources, and locations.
