@@ -1,5 +1,5 @@
 ##Front-End Tools
-Front-End Tools Description Here
+The front-end of the website is implemented using CSS, Bootstrap, Javascript, and AngularJS.
 
 ##Back-End Tools
 The back-end of the website consists of two parts, the database and the web framework.
