@@ -4,5 +4,6 @@ The next step is to setup a **Droplet**, the virtual machine on which the server
 
 Once inside, we did the following:
 ---
-`cd /var/www/html
- git clone https://github.com/username/repo.git`
+`cd /var/www/html`
+---
+`git clone https://github.com/username/repo.git`
