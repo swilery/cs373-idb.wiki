@@ -7,7 +7,7 @@ Once inside, we did the following to clone our project:
 cd /var/www/html
 git clone https://github.com/username/repo.git
 ```
-The subsequent setup, creation of **flask**, configuring **virtual host** all done by following https://github.com/brpowell/flask-example/wiki/Hosting-on-Digital-Ocean to the teeth.
+The subsequent setup, creation of **flask**, and configuration **virtual host** are all done by following https://github.com/brpowell/flask-example/wiki/Hosting-on-Digital-Ocean to the teeth.
 
 Next, we registered a domain name on **Namecheap**. This process is pretty straight forward. We then added the name into **Digital Ocean** and created the following two `CNAME records`:
 ```
