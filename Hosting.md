@@ -20,6 +20,6 @@ ns1.digitalocean.com
 ns2.digitalocean.com
 ns3.digitalocean.com
 ```
-This information takes a while to propagate, from half and hour to two days. 
+This information takes a while to propagate, from half an hour to two days. 
 
 Afterward, we modified `/etc/apache2/ports.conf`, changing `Listen 80` to `Listen 8080` and modified `/etc/apache2/sites-available/cs373-idb.conf`, changing `<VirtualHost *:80>` to `<VirtualHost *:8080>`. This way, **apache2** listens on a port different from **80** so that our **flask** application can use that port. Restarting `apache2` was the final action.
