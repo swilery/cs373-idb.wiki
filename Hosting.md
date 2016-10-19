@@ -15,3 +15,4 @@ ns1.digitalocean.com
 ns2.digitalocean.com
 ns3.digitalocean.com
 ```
+This information takes a while to propagate, from half and hour to two days. 
