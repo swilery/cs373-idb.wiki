@@ -1,1 +1,3 @@
 The following page describes how we setup our **Digital Ocean** server. **Digital Ocean** charges its users a fee for hosting their websites, but if you access **Digital Ocean** through **Github's Education Pack**, https://education.github.com/, **Digital Ocean** provides you with a $50 credit after you enter the token provided by **Github**.
+
+The next step is to setup a **Droplet**, the virtual machine on which the server is actually going to reside. For our purposes, we chose an **Ubuntu** with **512MB** of **RAM** on **1 CPU** and **20GB SSD**.
