@@ -7,3 +7,4 @@ Once inside, we did the following to clone our project:
 cd /var/www/html
 git clone https://github.com/username/repo.git
 ```
+The subsequent setup, creation of **flask**, configuring **virtual host** all done by following https://github.com/brpowell/flask-example/wiki/Hosting-on-Digital-Ocean to the teeth.
