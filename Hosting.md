@@ -9,7 +9,12 @@ git clone https://github.com/username/repo.git
 ```
 The subsequent setup, creation of **flask**, configuring **virtual host** all done by following https://github.com/brpowell/flask-example/wiki/Hosting-on-Digital-Ocean to the teeth.
 
-Next, we registered a domain name on **Namecheap**. This process is pretty straight forward. However, we had to login into our account in the noneducational version of **Namecheap** and add the following three nameservers to our domain:
+Next, we registered a domain name on **Namecheap**. This process is pretty straight forward. We then added the name into **Digital Ocean** and created the following two `CNAME records`:
+```
+Name: *    IP: OurDomainName
+Name: www  IP: OurDomainName
+```
+However, we had to login into our account in the noneducational version of **Namecheap** and add the following three nameservers to our domain:
 ```
 ns1.digitalocean.com
 ns2.digitalocean.com
