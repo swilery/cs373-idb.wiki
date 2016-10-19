@@ -3,5 +3,5 @@ The following page describes how we setup our **Digital Ocean** server. **Digita
 The next step is to setup a **Droplet**, the virtual machine on which the server is actually going to reside. For our purposes, we chose an **Ubuntu** with a **512MB RAM** on **1 CPU** and **20GB SSD**. We declines to add as **SSH key** so a temporary password was e-mailed to us which we had to subsequently change. You have the option of accessing the machine from a terminal on **Digital Ocean** but a better option is to **ssh** into the **Droplet** using `ssh root@Droplet'sIPAddress`. 
 
 Once inside, we did the following:
-`    cd /var/www/html
-     git clone https://github.com/username/repo.git`.
+    cd /var/www/html
+    git clone https://github.com/username/repo.git
