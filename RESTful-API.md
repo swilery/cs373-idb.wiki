@@ -1,13 +1,18 @@
-##Making API Requests
-Link to Apiary Documentation Here
+#Making API Requests
 
-General Request Description Here
+##API documentation provide on Apiary.io
+<http://docs.cs373idb6.apiary.io/#>
 
+##General Request Description
+
+Requests will be via GET to entire pillars(article, source, location) for a comprehensive list of each type of data. Also requests via GET may be made for specific articles, sources and locations.
+
+##Requests
 ###Article Requests
-Article Request Description Here
+GET with /articles/article_id
 
 ###Source Requests
-Source Requests Here
+GET with /sources/source_id
 
 ###Location Requests
-Location Requests Here
+GET with /location/location_id
