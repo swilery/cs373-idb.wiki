@@ -1,5 +1,5 @@
 ##Front-End Tools
-The front-end of the website is implemented using CSS, [Bootstrap](http://getbootstrap.com/), Javascript, and [AngularJS](https://angularjs.org/).
+The front-end of the website is implemented using CSS, [Bootstrap](http://getbootstrap.com/), Javascript, and [AngularJS](https://angularjs.org/). Bootstrap grid layout was used heavily in all pages to give a structured look and feel. AngularJS and Flask are used to embed data dynamically allowing minimal static HTML.
 
 ##Back-End Tools
 The back-end of the website consists of two parts, the database and the web framework.
