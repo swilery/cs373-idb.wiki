@@ -2,7 +2,7 @@
 
 ## Layout
 
-The navigation well and search function will be visible on all pages for ease of use. It is conveniently located at the top of the page and resizes automatically depending on resolution and/or window size.
+The navigation well and search function will be visible on all pages for ease of use. It is conveniently located at the top of the page and resizes automatically depending on resolution and/or window size. The layout of each page is structured with Bootstrap in a column and grid form. AngularJS fields appear in the templated pages and display embedded information via Flask.
 
 ### Splash
 
@@ -10,11 +10,11 @@ The splash page with be the main entry point for users, this page will display d
 
 ### About
 
-The about page lists details of the team, data, and tools used during development.
+The about page lists details of the team, data, and tools used during development. Data from GitHub includes: number of commits, number of issues, and unit tests written. Both site totals and individual totals are displayed. Lists of each of the tools, links to the APIs the data was obtained from, and links to relevant sites are also provided.
 
 ### Main Pillar Pages
 
-Each of our database pillars is represented by a separate page displaying a table of the current applicable data such as source, location or article lists.
+Each of our database pillars is represented by a separate page displaying a table of the current applicable data such as source, location or article lists. The page itself uses a layout with Bootstrap to display the navigation well and the table. Each table is sort-able and gives links to specific individual data pages where appropriate.
 
 ### Single Pages
 
