@@ -15,8 +15,10 @@ It is possible to monitor the tables and their contents through `psql`. to list 
 Before the is able to interact directly with the server, we needed to update two configuration files in order to route the requests to the right address and post.
 
 In `postgresql.conf`, we added the following line 
+
     listen_addresses = '*'
 In `pg_hba.conf`, we added the following line
+
     host all all 0.0.0.0/0 md5
 
 ###flask interaction with the data base
