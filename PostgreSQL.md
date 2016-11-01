@@ -1,4 +1,4 @@
-The following describes the set up of PostgreSQL on a DigitalOcean server running on a Ubuntu 16.o4 LTS. 
+The following describes the set up of PostgreSQL on a DigitalOcean server running on a Ubuntu 16.04 LTS. 
 
 The process of installing PostgreSQL is straight forward and requires a minimal number of commands in order to get started. 
 Using the `apt` packaging system: 
