@@ -36,4 +36,3 @@
 * **languages**: Languages spoken in this country.
 * **name**: Name of the country.
 * **region**: Continent this country is located at.
-## 
