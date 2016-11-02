@@ -51,5 +51,3 @@ In `postgresql.conf`, we added the following line
 In `pg_hba.conf`, we added the following line
 
     host all all 0.0.0.0/0 md5
-
-###flask interaction with the data base
