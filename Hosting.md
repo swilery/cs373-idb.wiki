@@ -23,3 +23,33 @@ ns3.digitalocean.com
 This information takes a while to propagate, from half an hour to two days. 
 
 Afterward, we modified `/etc/apache2/ports.conf`, changing `Listen 80` to `Listen 8080` and modified `/etc/apache2/sites-available/cs373-idb.conf`, changing `<VirtualHost *:80>` to `<VirtualHost *:8080>`. This way, **apache2** listens on a port different from **80** so that our **flask** application can use that port. Restarting `apache2` was the final action.
+
+### PostgreSQL
+
+The following describes the set up of PostgreSQL on a DigitalOcean server running on a Ubuntu 16.04 LTS. 
+
+The process of installing PostgreSQL is straight forward and requires a minimal number of commands in order to get started. 
+Using the `apt` packaging system: 
+    
+    sudo apt-get update
+    sudo apt-get install postgresql 
+
+Upon installation, the system automatically creates a user account called postgres. This account is associated to the default PostgreSQL role. In order to use PostgreSQL, switch to the postgres account:
+   
+    sudo -i -u postgres
+
+In order to run PostgreSQL through the shell, enter `psql`. This will allow you to interact directly with the database. 
+
+It is possible to monitor the tables and their contents through `psql`. to list the tables, type `\d`, in order to  list the list the contents of a table, type `dt`.
+
+Before the is able to interact directly with the server, we needed to update two configuration files in order to route the requests to the right address and post.
+
+In `postgresql.conf`, we added the following line 
+
+    listen_addresses = '*'
+
+In `pg_hba.conf`, we added the following line
+
+    host all all 0.0.0.0/0 md5
+
+###flask interaction with the data base
