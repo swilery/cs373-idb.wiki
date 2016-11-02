@@ -12,14 +12,22 @@ Requests will be via GET to entire pillars(article, source, location) for a comp
 GET http://www.bestbytes.me/api/all
 
 ###Article Requests
-GET with /articles/article_id
+GET http://www.bestbytes.me/api/articles/all
+
+GET http://www.bestbytes.me/api/articles/page={page_num}
+
+GET http://www.bestbytes.me/api/articles/id={id_num}
 
 ###Source Requests
-GET http://www.bestbytes.me/sources
+GET http://www.bestbytes.me/api/sources/all
 
-GET with /sources/source_id
+GET http://www.bestbytes.me/api/sources/page={page_num}
+
+GET http://www.bestbytes.me/api/sources/id={id_num}
 
 ###Location Requests
-GET http://www.bestbytes.me/locations
+GET http://www.bestbytes.me/api/locations/all
 
-GET with /location/location_id
+GET http://www.bestbytes.me/api/locations/page={page_num}
+
+GET http://www.bestbytes.me/api/locations/id={id_num}
