@@ -8,9 +8,10 @@
 Requests will be via GET to entire pillars(article, source, location) for a comprehensive list of each type of data. Also requests via GET may be made for specific articles, sources and locations. The API responds to GET requests for lists of all articles, sources and locations, as well as single articles, sources and locations. Data is returned in JSON form. Further information can be obtained at the [Apiary Documentation.](http://docs.cs373idb6.apiary.io/)
 
 ##Requests
-###Article Requests
-GET http://www.bestbytes.me/articles
+###All Data Request
+GET http://www.bestbytes.me/api/all
 
+###Article Requests
 GET with /articles/article_id
 
 ###Source Requests
