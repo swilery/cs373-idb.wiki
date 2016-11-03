@@ -1,3 +1,5 @@
+The following is a high level description of the attributes of the objects currently present in the database, and relationships among all these objects.
+
 ## Articles
 
 ### Attributes:
