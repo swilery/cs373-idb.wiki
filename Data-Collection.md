@@ -2,9 +2,15 @@ The data displayed throughout our website went through several manipulations bef
 
 ***
 ### Search for RESTful API Sources
+Once we had decided on news stories as our website's topic, we began searching for RESTful APIs that would provide a variety of information. Our first API was [News API](https://newsapi.org/), which provided information for both our articles and sources pillars. This API supplies all of the data about news sources we used and about one-third of the articles. The second API we discovered was at [Newslookup.com](http://www.newslookup.com/). This API provides the other two-thirds of our article data. The most important feature Newslookup provided was the ability to pull articles for a particular region in the world which allowed us to connect our articles to the countries used in our locations pillar. The third and final API source we used as part of our website was the [REST Countries](http://restcountries.eu/) API. From this API, we were able to incorporate information about various world countries into our website. Each country was assigned a particular region and thus we were able to connect articles from a particular region to the various countries within that region. Additionally, each source already had information about the country where it is located, so the sources could also be connected to the locations pillar.
 
 ***
 ### Data Collection and Processing
+The collection of data for our sources and locations pillars was relatively straightforward as all of the information for them was obtained from two different APIs, so there was no need to worry about merging data in different formats. On the other hand, the articles data was collected from two different APIs so this information needed to be processed and combined together in a common format.
+
+Collecting data from the REST Countries API was as simple as using a python script to make an HTTP `GET` request to `https://restcountries.eu/rest/v1/all`. The data returned from the API was already in json format and needed little processing in python. The process that was done included removing extraneous information we didn't need for our site, replacing language abbreviations with their full English names, and assigning each country a region.
+
+Collecting data from the News API for sources was just as simple. Using a python script and HTTP `GET` request was made to `https://newsapi.org/v1/sources`. This data was also returned in json format and the only processing required was to add region information to each source based upon that source's country. Each source also had a unique id which was pulled out and stored as a list in a separate json file for use when pulling articles from the News API.
 
 ***
 ### PostgreSQL Database Storage
