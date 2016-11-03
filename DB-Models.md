@@ -1,6 +1,6 @@
 ## Articles
 
-### Atributes:
+### Attributes:
 * **id_num**: The unique number identifier for the corresponding article.
 * **title**: The title of the article.
 * **description**: An overview of the article's contents. 
@@ -12,7 +12,13 @@
 * **source_name**: Name of the publisher
 * **region**: The continent where the publisher is located at.
 
+### Relationships:
+* **Source**: The publisher of this article.
+* **Location**: The location of the publisher of this article.
+
 ## Sources
+
+### Attributes:
 * **id_num**: The unique number identifier for the corresponding source.
 * **id_name**: name of the source. Used for the purpose of pulling data from the database.
 * **language**: Language the article was published in. 
@@ -26,7 +32,13 @@
 * **region**: The continent where the publisher is located at.
 * **country**: The country where the publisher is located at.
 
+### Relationships:
+* **Location**: The location of this publisher.
+* **Article**: Articles published by this source.
+
 ## Locations
+
+### Attributes:
 * **id_num**: The unique number identifier for the corresponding location.
 * **currencies**: name of the accepted currency in this country.
 * **latlng**: latitude and longitude pointing to the generic location of this country. 
@@ -36,3 +48,7 @@
 * **languages**: Languages spoken in this country.
 * **name**: Name of the country.
 * **region**: Continent this country is located at.
+
+### Relationships:
+* **Source**: Publishers present in this location.
+* **Article**: Articles which source is present in this location.
