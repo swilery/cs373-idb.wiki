@@ -8,6 +8,7 @@
   * [Locations](https://github.com/swilery/cs373-idb/wiki/Locations)
   * [RESTful API](https://github.com/swilery/cs373-idb/wiki/RESTful-API)
   * [DB Model](https://github.com/swilery/cs373-idb/wiki/DB-Models)
+  * [Search](https://github.com/swilery/cs373-idb/wiki/Search)
   * [About](https://github.com/swilery/cs373-idb/wiki/About)
 * [Data Collection](https://github.com/swilery/cs373-idb/wiki/Data-Collection)
 * [Hosting](https://github.com/swilery/cs373-idb/wiki/Hosting)
