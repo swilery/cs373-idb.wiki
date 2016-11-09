@@ -12,5 +12,5 @@
   * [About](https://github.com/swilery/cs373-idb/wiki/About)
 * [Data Collection](https://github.com/swilery/cs373-idb/wiki/Data-Collection)
 * [Hosting](https://github.com/swilery/cs373-idb/wiki/Hosting)
-* [Planning Poker](https://github.com/swiler/cs373-idb/wiki/Planning-Poker)
+* [Planning Poker](https://github.com/swilery/cs373-idb/wiki/Planning-Poker)
 * [Tools](https://github.com/swilery/cs373-idb/wiki/Tools)
