@@ -1,1 +1,1 @@
-< Search Capability Documentation >
+We have a search function named **news_search()** that grabs the a string the **searchbar**. It then feeds that string into the search function that came with **SQlAlchemy**. The results gets rendered in **search.html**.
