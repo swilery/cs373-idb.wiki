@@ -11,6 +11,7 @@
   * [Search](https://github.com/swilery/cs373-idb/wiki/Search)
   * [About](https://github.com/swilery/cs373-idb/wiki/About)
 * [Data Collection](https://github.com/swilery/cs373-idb/wiki/Data-Collection)
+* [Auto Update](https://github.com/swilery/cs373-idb/wiki/Auto-Update)
 * [Hosting](https://github.com/swilery/cs373-idb/wiki/Hosting)
 * [PlanIT Poker](https://github.com/swilery/cs373-idb/wiki/PlanIT-Poker)
 * [Tools](https://github.com/swilery/cs373-idb/wiki/Tools)
