@@ -1,1 +1,3 @@
 We have a search button in our **index.html** where a user can specify a string to search on the **searchbar**. A search function named **news_search()** that grabs the a string from the **searchbar**. It then feeds that string into the search function that came with **SQlAlchemy**. The results get rendered in **search.html**.
+
+In **parse_db.py** we needed to add `db.configure_mappings()` in order for the search function to behave properly. Otherwise, any search string will result in no data being returned.
